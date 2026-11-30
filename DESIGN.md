@@ -170,7 +170,7 @@ Soft curves throughout: arch tops (full round top, 22px bottom corners) on the h
 - **Internal Padding:** 28 to 48px fluid.
 
 ### Navigation
-Sticky solid cream bar, 76px (64px mobile), gold logo left, text links with a gold underline that grows from the left on hover, primary WhatsApp button right. Links hide below 1080px; the nav button hides below 760px in favor of the dock.
+Sticky solid cream bar, 88px (72px mobile), gold logo left at 68px (56px mobile) height, text links with a gold underline that grows from the left on hover, primary WhatsApp button right. Links hide below 1080px; the nav button hides below 760px in favor of the dock.
 
 ### Accordion (FAQ)
 Native details elements separated by soft-gold rules, 600 weight questions, gold caret that rotates on open.

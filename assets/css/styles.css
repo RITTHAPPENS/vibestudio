@@ -54,7 +54,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--cream);
@@ -128,9 +128,9 @@ p { margin: 0; text-wrap: pretty; }
 .nav.is-scrolled { border-bottom-color: rgb(176 138 90 / 0.35); }
 .nav__inner {
   max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter);
-  height: 76px; display: flex; align-items: center; gap: 32px;
+  height: 88px; display: flex; align-items: center; gap: 32px;
 }
-.nav__logo img { height: 48px; width: auto; }
+.nav__logo img { height: 68px; width: auto; }
 .nav__links { display: flex; gap: clamp(18px, 2.2vw, 32px); margin-left: auto; }
 .nav__links a { position: relative; text-decoration: none; font-size: 0.98rem; color: var(--ink); padding: 4px 0; transition: color .3s; }
 .nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease); }
@@ -325,10 +325,10 @@ main > section.contact { max-width: none; padding: var(--section) 0 0; }
 
 @media (max-width: 760px) {
   body { padding-bottom: 76px; }
-  .nav__inner { height: 64px; }
-  .nav__logo img { height: 40px; }
+  .nav__inner { height: 72px; }
+  .nav__logo img { height: 56px; }
   .nav__cta { display: none; }
-  html { scroll-padding-top: 76px; }
+  html { scroll-padding-top: 84px; }
   .hero { padding-top: 20px !important; }
   .hero__actions .btn { flex: 1 1 100%; }
   .cards__list { grid-template-columns: 1fr; }
