@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T11:30:00+01:00",
+  "title": "Design System: Vibe Studio 20",
+  "extensions": {
+    "colorMeta": {
+      "cream": { "role": "neutral", "displayName": "Studio Cream", "canonical": "#f8f2ed" },
+      "blush": { "role": "neutral", "displayName": "Blush", "canonical": "#f2e5df" },
+      "card-paper": { "role": "neutral", "displayName": "Card Paper", "canonical": "#fbf7f3" },
+      "rose": { "role": "primary", "displayName": "Logo Rose", "canonical": "#8f585e" },
+      "rose-deep": { "role": "primary", "displayName": "Deep Old-Rose", "canonical": "#6f3f46", "tonalRamp": ["#2e1a1d", "#45262b", "#5a3238", "#6f3f46", "#8f585e", "#b07f84", "#d3b2b5", "#f2e5df"] },
+      "rose-ink": { "role": "primary", "displayName": "Old-Rose Ink", "canonical": "#5a3238" },
+      "ink": { "role": "neutral", "displayName": "Plum Ink", "canonical": "#3b2a2d" },
+      "muted": { "role": "neutral", "displayName": "Muted Plum", "canonical": "#6c5457" },
+      "gold": { "role": "secondary", "displayName": "Champagne Gold", "canonical": "#b08a5a", "tonalRamp": ["#3d2e1c", "#5c4529", "#7d5f3a", "#9a764b", "#b08a5a", "#c7a77d", "#d9c1a0", "#ead2a8"] },
+      "gold-soft": { "role": "secondary", "displayName": "Soft Gold", "canonical": "#d9c1a0" },
+      "gold-light": { "role": "secondary", "displayName": "Light Gold", "canonical": "#ead2a8" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The single H1." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings." },
+      "title": { "displayName": "Title", "purpose": "Offer names, sub-headings, prices." },
+      "body": { "displayName": "Body", "purpose": "All reading text." },
+      "label": { "displayName": "Label", "purpose": "Buttons and list labels." }
+    },
+    "shadows": [
+      { "name": "rose-lift", "value": "0 18px 50px -24px rgb(111 63 70 / 0.35)", "purpose": "Primary buttons and the featured offer." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All transitions." },
+      { "name": "arch-reveal", "value": "clip-path inset 100% to 0 over 1.5s, image scale 1.12 to 1 over 1.9s", "purpose": "Arch photos open upward on entering view; disabled under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "dock", "value": "760px" },
+      { "name": "stack", "value": "900px" },
+      { "name": "nav-links", "value": "1080px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main contact action, always WhatsApp schreiben or Anrufen.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">WhatsApp schreiben</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; min-height: 54px; padding: 0 1.6em; border-radius: 999px; background: #6f3f46; color: #f8f2ed; font: 600 1rem/1 Figtree, system-ui, sans-serif; text-decoration: none; box-shadow: 0 18px 50px -24px rgb(111 63 70 / 0.35); transition: background-color .35s cubic-bezier(0.16,1,0.3,1), transform .2s; } .ds-btn-primary:hover { background: #5a3238; } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid #6f3f46; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action next to a primary button.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Anrufen</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 54px; padding: 0 1.6em; border-radius: 999px; border: 1px solid #b08a5a; color: #6f3f46; font: 600 1rem/1 Figtree, system-ui, sans-serif; text-decoration: none; transition: background-color .35s; } .ds-btn-ghost:hover { background: #f2e5df; } .ds-btn-ghost:focus-visible { outline: 2px solid #6f3f46; outline-offset: 3px; }"
+    },
+    {
+      "name": "Price Card",
+      "kind": "card",
+      "refersTo": "price-card",
+      "description": "Package price on blush.",
+      "html": "<div class=\"ds-price\"><strong>Einzeltraining</strong><span class=\"ds-price__n\">294 €</span><span class=\"ds-price__note\">rechnerisch 42 € pro Termin</span></div>",
+      "css": ".ds-price { display: grid; gap: 6px; padding: 24px 26px; background: #f2e5df; border-radius: 22px; font-family: Figtree, system-ui, sans-serif; color: #3b2a2d; } .ds-price strong { color: #6f3f46; } .ds-price__n { font-family: 'Tenor Sans', Optima, sans-serif; font-size: 2.2rem; color: #6f3f46; } .ds-price__note { color: #6c5457; font-size: 1.05rem; }"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "description": "Text link with a gold underline growing from the left.",
+      "html": "<a class=\"ds-nav-link\" href=\"#\">Preise</a>",
+      "css": ".ds-nav-link { position: relative; padding: 4px 0; color: #3b2a2d; text-decoration: none; font-family: Figtree, system-ui, sans-serif; } .ds-nav-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: #b08a5a; transform: scaleX(0); transform-origin: left; transition: transform .4s cubic-bezier(0.16,1,0.3,1); } .ds-nav-link:hover { color: #6f3f46; } .ds-nav-link:hover::after { transform: scaleX(1); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Studio Arch",
+    "overview": "A calm, classic boutique-studio system taken straight from the client's own room: light cream walls, round backlit arches, an old-rose and gold logo. Pages are airy and generous, with large readable text for an audience that includes older adults. Nothing is hidden behind interactions: offers, prices, times and contact are plain and immediate. Expression lives in three places only: the graceful Tenor Sans headings, arch-topped photo frames with a fine inset gold hairline, and one deep old-rose band that closes the page. Everything else stays quiet.",
+    "keyCharacteristics": [
+      "Light cream ground, deep old-rose for emphasis, champagne gold only as hairlines and logo.",
+      "Arch-topped image frames, pill buttons, 22px soft cards.",
+      "Large body text (17 to 19px) and tap targets of at least 52px.",
+      "One authored motion: arches open upward as they enter the view."
+    ],
+    "rules": [
+      { "name": "The Gold Is Thread Rule", "body": "Gold appears as lines, dots and the logo, never as a filled surface or as small text on cream.", "section": "colors" },
+      { "name": "The One Deep Band Rule", "body": "A page carries at most one full-width deep old-rose band, and it closes the page with the contact actions.", "section": "colors" },
+      { "name": "The No Kicker Rule", "body": "Headings stand alone. No small uppercase labels above them.", "section": "typography" }
+    ],
+    "dos": [
+      "Do keep body and note text at 1.05rem or larger and contrast at 4.5:1 or better.",
+      "Do frame people and studio photos in the arch shape with the inset gold hairline.",
+      "Do state prices, durations and times as plain text, never behind an interaction.",
+      "Do respect reduced motion: arches and text appear instantly."
+    ],
+    "donts": [
+      "Don't use gold as text or fill on cream.",
+      "Don't style non-interactive tags as outlined pills; they read as buttons.",
+      "Don't add eyebrow labels, gradient text or decorative glass.",
+      "Don't use en or em dashes in copy; write \"8 bis 14 Uhr\"."
+    ]
+  }
+}
