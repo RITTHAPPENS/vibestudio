@@ -288,10 +288,10 @@ main > section.contact { max-width: none; padding: var(--section) 0 0; }
 
 /* Motion: content stays visible without JS */
 .js .reveal-text { opacity: 0; transform: translateY(16px); filter: blur(4px); transition: opacity 1s var(--ease), transform 1s var(--ease), filter 1s var(--ease); }
-.js .reveal-arch { clip-path: inset(100% 0 0 0 round 999px 999px var(--radius) var(--radius)); transition: clip-path 1.5s var(--ease); }
+.js .reveal-arch { clip-path: inset(100% 0 0 0); transition: clip-path 1.5s var(--ease); }
 .js .reveal-arch img { transform: scale(1.12); transition: transform 1.9s var(--ease); }
 .js .is-in.reveal-text, .js .is-in .reveal-text { opacity: 1; transform: none; filter: none; }
-.js .reveal-arch.is-in { clip-path: inset(0 0 0 0 round 999px 999px var(--radius) var(--radius)); }
+.js .reveal-arch.is-in { clip-path: inset(0 0 0 0); }
 .js .reveal-arch.is-in img { transform: none; }
 .js .hero .reveal-text:nth-child(2) { transition-delay: .12s; }
 .js .hero .reveal-text:nth-child(3) { transition-delay: .24s; }

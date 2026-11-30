@@ -24,14 +24,17 @@
   const hero = document.querySelectorAll(".hero .reveal-text, .hero .reveal-arch");
   requestAnimationFrame(() => requestAnimationFrame(() => hero.forEach((el) => el.classList.add("is-in"))));
 
+  // Observe the unclipped parent: a fully clipped element never reports as intersecting
   const io = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        entry.target.classList.add("is-in");
+        entry.target.querySelectorAll(".reveal-arch").forEach((el) => el.classList.add("is-in"));
         io.unobserve(entry.target);
       }
     });
-  }, { rootMargin: "0px 0px -12% 0px", threshold: 0.15 });
+  }, { rootMargin: "0px 0px -10% 0px", threshold: 0 });
 
-  document.querySelectorAll("main > section:not(.hero) .reveal-arch").forEach((el) => io.observe(el));
+  document.querySelectorAll("main > section:not(.hero)").forEach((section) => {
+    if (section.querySelector(".reveal-arch")) io.observe(section);
+  });
 })();
