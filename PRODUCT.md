@@ -29,14 +29,14 @@ Only two Reformers, so every session is personal: 1:1 or Duo (bring someone, or 
 - Phone/WhatsApp: 0172 4210387. Email: hallo@vibestudio20.de. Domain: vibestudio20.de. No Instagram/Facebook yet.
 - Training times: Mo 08-14, Di 08-14 + 16-18, Mi closed, Do 08-14, Fr 08-14 weekly plus 18-20 every 14 days; Sa 10-16 and So 11-16 every 14 days (same 14-day rhythm as Friday evening).
 - Bring: comfortable sportswear and non-slip Pilates socks (own, or buy in the studio).
-- Cancellation (planned): free up to 24 h before the confirmed appointment; later or no-show may incur 50 % of the session price.
+- Cancellation (confirmed by Nadine): free up to 12 h before the session starts; later cancellation may incur 50 % of the agreed session price.
 
 ## Capabilities and Constraints
 
 Offers and prices (confirmed):
 - Kennenlerntraining, 40 min, 25 € (1:1, once, no experience needed)
 - Einzeltraining, 60 min total (50 min on the Reformer), 49 €
-- Duo-Training, 50 min, 35 € per person (private Duo or single place in open Duo; children from 16)
+- Duo-Training, 60 min total (50 min on the Reformer), 35 € per person (private Duo or single place in open Duo; children from 16)
 - 7er-Karte Einzeltraining 294 € (7 for the price of 6, 42 € per session)
 - 7er-Karte Duo 210 € per person (30 € per session)
 - Cards paid on purchase, valid 6 months, dates arranged flexibly.
